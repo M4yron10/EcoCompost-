@@ -1,0 +1,496 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoCompost</title>  <script src="https://cdn.tailwindcss.com"></script>  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #EEF4EE;
+    }
+  </style></head>
+<body>  <header class="relative bg-gradient-to-r from-green-800 via-emerald-700 to-lime-700 text-white rounded-b-[3rem] shadow-2xl overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 py-10"><nav class="flex flex-col lg:flex-row items-center justify-between gap-6 mb-12">
+    <div>
+      <h1 class="text-5xl font-black">EcoCompost</h1>
+
+      <p class="text-lg mt-3 text-green-100 max-w-xl leading-relaxed">
+        Transforme resíduos orgânicos em vida para o solo com tecnologia,
+        sustentabilidade e educação ambiental.
+      </p>
+    </div>
+
+    <button class="bg-white/20 backdrop-blur-lg border border-white/30 px-6 py-3 rounded-2xl font-semibold hover:scale-105 transition-all duration-300 shadow-lg">
+      Entrar
+    </button>
+  </nav>
+
+  <div class="grid lg:grid-cols-2 gap-10 items-center pb-10">
+
+    <div>
+      <span class="bg-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-md">
+        🌱 Sustentabilidade Inteligente
+      </span>
+
+      <h2 class="text-6xl font-black leading-tight mt-6">
+        Compostagem moderna na palma da sua mão.
+      </h2>
+
+      <p class="mt-6 text-xl text-green-100 leading-relaxed max-w-2xl">
+        Aprenda, acompanhe e cuide da sua compostagem com um aplicativo
+        profissional, intuitivo e educativo.
+      </p>
+
+      <div class="flex flex-wrap gap-4 mt-8">
+        <button class="bg-white text-green-800 px-8 py-4 rounded-2xl font-bold shadow-xl hover:scale-105 transition-all duration-300">
+          Começar Agora
+        </button>
+
+        <button class="border border-white/40 px-8 py-4 rounded-2xl font-semibold backdrop-blur-lg hover:bg-white/10 transition-all">
+          Ver Recursos
+        </button>
+      </div>
+    </div>
+
+    <div class="relative">
+      <div class="bg-white/10 backdrop-blur-2xl border border-white/20 rounded-[2.5rem] p-8 shadow-2xl">
+        <div class="bg-white rounded-[2rem] p-6 shadow-xl">
+
+          <div class="flex items-center justify-between mb-6">
+            <div>
+              <p class="text-sm text-gray-500">Composteira</p>
+              <h3 class="text-2xl font-bold text-green-700">Status Saudável</h3>
+            </div>
+
+            <div class="w-16 h-16 rounded-2xl bg-green-100 flex items-center justify-center text-3xl">
+              🌿
+            </div>
+          </div>
+
+          <div class="space-y-4">
+
+            <div class="bg-green-50 rounded-2xl p-4">
+              <div class="flex justify-between mb-2">
+                <span class="font-medium">Umidade</span>
+                <span class="font-bold text-green-700">72%</span>
+              </div>
+
+              <div class="h-3 bg-green-100 rounded-full overflow-hidden">
+                <div class="h-full w-[72%] bg-green-600 rounded-full"></div>
+              </div>
+            </div>
+
+            <div class="bg-lime-50 rounded-2xl p-4">
+              <div class="flex justify-between mb-2">
+                <span class="font-medium">Matéria seca</span>
+                <span class="font-bold text-lime-700">Ideal</span>
+              </div>
+
+              <div class="h-3 bg-lime-100 rounded-full overflow-hidden">
+                <div class="h-full w-[85%] bg-lime-600 rounded-full"></div>
+              </div>
+            </div>
+
+            <div class="bg-emerald-50 rounded-2xl p-4 flex items-center justify-between">
+              <div>
+                <p class="text-sm text-gray-500">Próximo lembrete</p>
+                <h4 class="font-bold text-emerald-700">Revolver composto</h4>
+              </div>
+
+              <span class="bg-emerald-600 text-white px-4 py-2 rounded-xl text-sm font-semibold">
+                Amanhã
+              </span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  </header>  <main class="max-w-7xl mx-auto px-6 py-16"><section>
+  <div class="flex items-end justify-between mb-10 flex-wrap gap-4">
+
+    <div>
+      <p class="text-green-700 font-semibold uppercase tracking-widest text-sm">
+        Recursos Premium
+      </p>
+
+      <h2 class="text-5xl font-black text-gray-900 mt-2">
+        Tudo que você precisa
+      </h2>
+    </div>
+
+    <p class="text-lg text-gray-600 max-w-xl">
+      Um aplicativo completo para aprender compostagem de maneira prática,
+      científica e sustentável.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+    <div onclick="openModal('compostagem')"
+      class="cursor-pointer bg-white rounded-[2rem] p-8 shadow-lg border border-green-100 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300">
+      <div class="text-5xl mb-5">🌱</div>
+      <h3 class="text-3xl font-black text-green-700 mb-4">O que é Compostagem?</h3>
+      <p class="text-lg text-gray-600 leading-relaxed">
+        Aprenda como transformar resíduos orgânicos em adubo natural de forma sustentável.
+      </p>
+    </div>
+
+    <div onclick="openModal('passos')"
+      class="cursor-pointer bg-white rounded-[2rem] p-8 shadow-lg border border-green-100 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300">
+      <div class="text-5xl mb-5">📘</div>
+      <h3 class="text-3xl font-black text-green-700 mb-4">Guia Passo a Passo</h3>
+      <p class="text-lg text-gray-600 leading-relaxed">
+        Aprenda montagem, umidade, controle de odores e manutenção correta.
+      </p>
+    </div>
+
+    <div onclick="openModal('residuosPermitidos')"
+      class="cursor-pointer bg-white rounded-[2rem] p-8 shadow-lg border border-green-100 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300">
+      <div class="text-5xl mb-5">♻️</div>
+      <h3 class="text-3xl font-black text-green-700 mb-4">Resíduos Permitidos</h3>
+      <p class="text-lg text-gray-600 leading-relaxed">
+        Descubra quais materiais aceleram a compostagem e quais evitar.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="mt-24">
+
+  <div class="mb-10">
+    <p class="uppercase tracking-widest text-green-700 text-sm font-semibold">
+      Conhecimento Científico
+    </p>
+
+    <h2 class="text-5xl font-black text-gray-900 mt-3">
+      Parâmetros da Compostagem
+    </h2>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+    <div class="bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+      <h3 class="text-3xl font-black text-green-800 mb-4">Relação C/N</h3>
+
+      <p class="text-lg text-gray-600 leading-relaxed">
+        O equilíbrio entre carbono e nitrogênio acelera a decomposição e evita odores desagradáveis.
+      </p>
+    </div>
+
+    <div class="bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+      <h3 class="text-3xl font-black text-green-800 mb-4">Temperatura</h3>
+
+      <p class="text-lg text-gray-600 leading-relaxed">
+        A temperatura indica a atividade microbiana e ajuda na eliminação de patógenos.
+      </p>
+    </div>
+
+    <div class="bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+      <h3 class="text-3xl font-black text-green-800 mb-4">Umidade</h3>
+
+      <p class="text-lg text-gray-600 leading-relaxed">
+        A compostagem deve permanecer úmida, porém sem excesso de água.
+      </p>
+    </div>
+
+    <div class="bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+      <h3 class="text-3xl font-black text-green-800 mb-4">Aeração</h3>
+
+      <p class="text-lg text-gray-600 leading-relaxed">
+        O revolvimento periódico fornece oxigênio aos microrganismos aeróbios.
+      </p>
+    </div>
+
+    <div class="bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+      <h3 class="text-3xl font-black text-green-800 mb-4">Maturação</h3>
+
+      <p class="text-lg text-gray-600 leading-relaxed">
+        O composto maturado apresenta coloração escura e cheiro semelhante ao solo.
+      </p>
+    </div>
+
+    <div class="bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+      <h3 class="text-3xl font-black text-green-800 mb-4">Granulometria</h3>
+
+      <p class="text-lg text-gray-600 leading-relaxed">
+        Partículas menores aumentam a área de contato microbiano e aceleram a decomposição.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+  </main>  <footer class="bg-gradient-to-r from-green-900 to-emerald-900 text-white mt-24 rounded-t-[3rem]">
+    <div class="max-w-7xl mx-auto px-6 py-12 flex flex-col lg:flex-row justify-between gap-8"><div>
+    <h2 class="text-4xl font-black">EcoCompost</h2>
+
+    <p class="mt-4 text-green-100 max-w-lg leading-relaxed text-lg">
+      Educação ambiental moderna para transformar resíduos em vida.
+    </p>
+  </div>
+
+  <div>
+    <h3 class="font-bold text-white mb-4">Tecnologias</h3>
+
+    <div class="space-y-2 text-green-100">
+      <p>Flutter</p>
+      <p>Firebase</p>
+      <p>Material Design</p>
+    </div>
+  </div>
+
+</div>
+
+  </footer>  <script>
+    const sections = {
+      compostagem: {
+        title: 'O que é Compostagem?',
+        text: `A compostagem é um processo biológico natural onde microrganismos, fungos e bactérias decompõem resíduos orgânicos, transformando-os em húmus rico em nutrientes.
+
+Benefícios da compostagem:
+
+• Redução do lixo doméstico;
+• Produção de adubo natural;
+• Melhoria da fertilidade do solo;
+• Redução dos gases de efeito estufa;
+• Sustentabilidade ambiental.
+
+A compostagem ajuda a reutilizar resíduos orgânicos que normalmente seriam descartados em aterros sanitários.`
+      },
+
+      passos: {
+        title: 'Guia Passo a Passo',
+        text: `PASSO 1 — Escolha o recipiente
+Utilize baldes, caixas ou composteiras próprias.
+
+PASSO 2 — Adicione matéria seca
+Folhas secas, papelão e serragem ajudam no equilíbrio da compostagem.
+
+PASSO 3 — Adicione matéria úmida
+Restos de frutas, verduras e borra de café são excelentes resíduos orgânicos.
+
+PASSO 4 — Faça camadas
+Intercale resíduos secos e úmidos para manter equilíbrio entre carbono e nitrogênio.
+
+PASSO 5 — Controle a umidade
+A compostagem deve permanecer úmida, mas sem excesso de água.
+
+PASSO 6 — Revolva periodicamente
+Misture os resíduos para fornecer oxigênio aos microrganismos.
+
+PASSO 7 — Aguarde a maturação
+Após algumas semanas ou meses, o composto ficará escuro e com cheiro semelhante ao solo.`
+      },
+
+      residuosPermitidos: {
+        title: 'Resíduos Permitidos',
+        text: `Materiais recomendados para compostagem:
+
+• Cascas de frutas;
+• Verduras;
+• Borra de café;
+• Casca de ovo triturada;
+• Folhas secas;
+• Papel sem tinta;
+• Serragem;
+• Restos vegetais.
+
+Evite:
+
+• Carnes;
+• Óleos;
+• Laticínios;
+• Alimentos muito gordurosos;
+• Fezes de animais domésticos.
+
+Os materiais secos ajudam no controle da umidade e da relação carbono/nitrogênio.`
+      },
+      guia: {
+        title: 'Guia de Compostagem',
+        text: 'Para iniciar sua compostagem utilize resíduos orgânicos, mantenha equilíbrio entre materiais secos e úmidos e realize o revolvimento periódico.'
+      },
+      residuos: {
+        title: 'Resíduos Permitidos',
+        text: 'Frutas, verduras, folhas secas, borra de café e cascas de ovos são excelentes materiais para compostagem.'
+      },
+      sustentabilidade: {
+        title: 'Sustentabilidade',
+        text: 'A compostagem reduz resíduos enviados aos aterros sanitários e contribui para redução dos gases de efeito estufa.'
+      }
+    };
+
+    function openModal(section) {
+      const modal = document.getElementById('modal');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalText = document.getElementById('modalText');
+
+      modalTitle.innerText = sections[section].title;
+      modalText.innerText = sections[section].text;
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+    }
+
+    function calculateCompost() {
+      const wet = parseFloat(document.getElementById('wet').value) || 0;
+      const dry = parseFloat(document.getElementById('dry').value) || 0;
+
+      const idealDry = wet * 2;
+      const result = document.getElementById('result');
+
+      if (dry < idealDry) {
+        result.innerHTML = `⚠️ Adicione mais matéria seca. Ideal: ${idealDry.toFixed(1)} kg.`;
+      } else {
+        result.innerHTML = '✅ Sua proporção está equilibrada.';
+      }
+    }
+
+    function searchContent() {
+      const input = document.getElementById('search').value.toLowerCase();
+      const cards = document.querySelectorAll('.search-card');
+
+      cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+
+        if (text.includes(input)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function toggleDarkMode() {
+      document.body.classList.toggle('bg-gray-900');
+      document.body.classList.toggle('text-white');
+    }
+  </script>  <section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="flex flex-wrap gap-4 items-center justify-between mb-10">
+      <div>
+        <h2 class="text-5xl font-black text-green-800">Ferramentas Interativas</h2>
+        <p class="text-lg text-gray-600 mt-3">
+          Recursos funcionais para auxiliar sua compostagem.
+        </p>
+      </div><button onclick="toggleDarkMode()"
+    class="bg-green-700 text-white px-6 py-3 rounded-2xl font-bold hover:scale-105 transition-all">
+    🌙 Alternar Tema
+  </button>
+</div>
+
+<div class="bg-white rounded-[2rem] shadow-xl p-8 border border-green-100 mb-10">
+  <h3 class="text-3xl font-black text-green-700 mb-6">Pesquisa Inteligente</h3>
+
+  <input
+    type="text"
+    id="search"
+    onkeyup="searchContent()"
+    placeholder="Pesquisar conteúdos..."
+    class="w-full p-4 rounded-2xl border border-green-200 text-lg"
+  />
+</div>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+  <div class="search-card bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+    <h3 class="text-3xl font-black text-green-700 mb-4">Guia</h3>
+
+    <p class="text-gray-600 text-lg leading-relaxed">
+      Aprenda a montar e cuidar da sua composteira.
+    </p>
+
+    <button onclick="openModal('guia')"
+      class="mt-6 bg-green-700 text-white px-6 py-3 rounded-2xl font-bold hover:scale-105 transition-all">
+      Abrir
+    </button>
+  </div>
+
+  <div class="search-card bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+    <h3 class="text-3xl font-black text-green-700 mb-4">Resíduos</h3>
+
+    <p class="text-gray-600 text-lg leading-relaxed">
+      Descubra materiais permitidos e proibidos.
+    </p>
+
+    <button onclick="openModal('residuos')"
+      class="mt-6 bg-green-700 text-white px-6 py-3 rounded-2xl font-bold hover:scale-105 transition-all">
+      Abrir
+    </button>
+  </div>
+
+  <div class="search-card bg-white rounded-[2rem] p-8 shadow-lg border border-green-100">
+    <h3 class="text-3xl font-black text-green-700 mb-4">Sustentabilidade</h3>
+
+    <p class="text-gray-600 text-lg leading-relaxed">
+      Veja os impactos ambientais positivos da compostagem.
+    </p>
+
+    <button onclick="openModal('sustentabilidade')"
+      class="mt-6 bg-green-700 text-white px-6 py-3 rounded-2xl font-bold hover:scale-105 transition-all">
+      Abrir
+    </button>
+  </div>
+
+</div>
+
+<div class="bg-white rounded-[2rem] shadow-xl p-8 border border-green-100 mt-14">
+  <h3 class="text-4xl font-black text-green-700 mb-8">
+    Calculadora de Compostagem
+  </h3>
+
+  <div class="grid md:grid-cols-2 gap-6">
+
+    <div>
+      <label class="font-bold text-lg">Matéria Úmida (kg)</label>
+      <input
+        type="number"
+        id="wet"
+        class="w-full mt-3 p-4 rounded-2xl border border-green-200"
+        placeholder="Ex: 2"
+      />
+    </div>
+
+    <div>
+      <label class="font-bold text-lg">Matéria Seca (kg)</label>
+      <input
+        type="number"
+        id="dry"
+        class="w-full mt-3 p-4 rounded-2xl border border-green-200"
+        placeholder="Ex: 4"
+      />
+    </div>
+
+  </div>
+
+  <button onclick="calculateCompost()"
+    class="mt-8 bg-green-700 text-white px-8 py-4 rounded-2xl font-black text-lg hover:scale-105 transition-all">
+    Calcular
+  </button>
+
+  <div id="result"
+    class="mt-8 text-2xl font-bold text-green-700"></div>
+</div>
+
+  </section>  <div id="modal"
+    class="fixed inset-0 bg-black/60 hidden items-center justify-center z-50 p-6"><div class="bg-white rounded-[2rem] p-10 max-w-2xl w-full shadow-2xl">
+  <div class="flex justify-between items-center mb-6">
+    <h2 id="modalTitle" class="text-4xl font-black text-green-700"></h2>
+
+    <button onclick="closeModal()"
+      class="text-3xl font-bold text-gray-500 hover:text-black">
+      ×
+    </button>
+  </div>
+
+  <p id="modalText" class="text-lg text-gray-600 leading-relaxed whitespace-pre-line"></p>
+</div>
+
+  </div></body>
+</html>
